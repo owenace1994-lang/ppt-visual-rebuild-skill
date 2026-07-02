@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT Visual Rebuild"
+  short_description: "Rebuild AI slide visuals as editable PPTX"
+  default_prompt: "Use $ppt-visual-rebuild-skill to rebuild AI-generated slide visuals into an editable, font-safe, delivery-ready PowerPoint deck."
